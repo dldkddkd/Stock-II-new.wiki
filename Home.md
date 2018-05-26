@@ -1,2 +1,2 @@
-Welcome to the BitCoding wiki!
+Welcome to the Stock II-new wiki!
 
